@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Podkarpackie Targi Ekonomii Społecznej - 4 grudnia 2026 - katalog wystawców</title>
+<meta name="description" content="Katalog wystawców Podkarpackich Targów Ekonomii Społecznej, edycja bożonarodzeniowa, 4 grudnia 2026, Centrum Handlowe Plaza w Rzeszowie. Regionalny Ośrodek Polityki Społecznej w Rzeszowie.">
+<link rel="preload" href="strony/001.jpg" as="image">
+<style>
+  :root { --navy:#103048; --red:#D82020; --bg:#eef3f6; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif; color:var(--navy); }
+  body { display:flex; flex-direction:column; }
+  #scena { flex:1; display:flex; align-items:center; justify-content:center; padding:16px 12px 6px; min-height:0; overflow:hidden; }
+  #ksiazka { margin:0 auto; }
+  .page { background:#fff; overflow:hidden; }
+  .page img { width:100%; height:100%; display:block; user-select:none; -webkit-user-drag:none; pointer-events:none; }
+  .page a.lk { position:absolute; display:block; z-index:5; cursor:pointer; border-radius:3px; }
+  .page a.lk:hover { background:rgba(216,32,32,.10); }
+  #pasek { display:flex; gap:8px; align-items:center; justify-content:center; flex-wrap:wrap; padding:10px 12px 14px; }
+  #pasek button, #pasek a.btn { font:inherit; font-size:15px; border:1px solid #c9d5dd; background:#fff; color:var(--navy); border-radius:8px; height:38px; min-width:42px; padding:0 12px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; text-decoration:none; }
+  #pasek button:hover, #pasek a.btn:hover { border-color:var(--navy); }
+  #pasek button:disabled { opacity:.35; cursor:default; }
+  #nr { width:58px; height:38px; text-align:center; font:inherit; font-size:15px; border:1px solid #c9d5dd; border-radius:8px; color:var(--navy); }
+  #ile { font-size:15px; }
+  .ukryj { position:absolute; left:-9999px; }
+  @media (max-width:600px){ #pasek .dl-txt { display:none; } }
+</style>
+</head>
+<body>
+<h1 class="ukryj">Podkarpackie Targi Ekonomii Społecznej - edycja bożonarodzeniowa, 4 grudnia 2026 - katalog wystawców</h1>
+<div id="scena"><div id="ksiazka"></div></div>
+<nav id="pasek" aria-label="Nawigacja">
+  <button id="pierwsza" title="Pierwsza strona" aria-label="Pierwsza strona">&#x23EE;</button>
+  <button id="wstecz" title="Poprzednia" aria-label="Poprzednia strona">&#x2190;</button>
+  <label for="nr" class="ukryj">Numer strony</label>
+  <input id="nr" type="number" inputmode="numeric" min="1" max="25" value="1" aria-label="Numer strony">
+  <span id="ile">/ 25</span>
+  <button id="dalej" title="Następna" aria-label="Następna strona">&#x2192;</button>
+  <button id="ostatnia" title="Ostatnia strona" aria-label="Ostatnia strona">&#x23ED;</button>
+  <button id="pelny" title="Pełny ekran" aria-label="Pełny ekran">&#x26F6;</button>
+  <a class="btn" href="Flipbook_Targi_Ekonomii_Spolecznej_2026-12-04.pdf" download title="Pobierz PDF">&#x2B73;<span class="dl-txt">&nbsp;PDF</span></a>
+</nav>
+<script src="js/page-flip.browser.js"></script>
+<script>
+const N = 25;
+const LINKI = [{"s": 2, "u": "https://zaz-rzeszow.pl", "x": 5.375621556242441, "y": 11.543301609379201, "w": 12.982125853261806, "h": 2.687815904713433}, {"s": 3, "u": "https://wyciskajzdrowie.pl", "x": 5.375621556242441, "y": 11.543301609379201, "w": 16.397325730807612, "h": 2.687815904713433}, {"s": 4, "u": "https://www.facebook.com/profile.php?id=100057305956091", "x": 5.375621556242441, "y": 11.543301609379201, "w": 35.289274302081324, "h": 2.687815904713433}, {"s": 5, "u": "https://caritas.rzeszow.pl/osoby-niepelnosprawne/wtz-kolbuszowa", "x": 5.375621556242441, "y": 11.543301609379201, "w": 15.579222863823668, "h": 2.687815904713433}, {"s": 6, "u": "https://gzaz.pl", "x": 5.375621556242441, "y": 11.543301609379201, "w": 6.519620608552907, "h": 2.687815904713433}, {"s": 7, "u": "https://cisstrzyzow.pl", "x": 5.375621556242441, "y": 11.543301609379201, "w": 12.19258194984792, "h": 2.687815904713433}, {"s": 8, "u": "https://www.facebook.com/milocianki", "x": 5.375621556242441, "y": 11.543301609379201, "w": 16.220937635834186, "h": 2.687815904713433}, {"s": 9, "u": "https://zpotrzebyserca.org", "x": 5.375621556242441, "y": 14.615811867157053, "w": 16.874411528733066, "h": 2.6878107781212206}, {"s": 10, "u": "https://www.facebook.com/profile.php?id=100092205240731", "x": 5.375621556242441, "y": 11.543301609379201, "w": 34.99193708032486, "h": 2.687815904713433}, {"s": 12, "u": "https://radosc.debica.pl/nasze-radosci/zaklad-aktywnosci-zawodowej/", "x": 5.375621556242441, "y": 14.615811867157053, "w": 14.868633607080781, "h": 2.6878107781212206}, {"s": 13, "u": "https://www.facebook.com/sm.mamwplyw", "x": 5.375621556242441, "y": 11.543301609379201, "w": 20.47103894139759, "h": 2.687815904713433}, {"s": 14, "u": "https://www.facebook.com/PCISwOrzechowce", "x": 5.375621556242441, "y": 11.543301609379201, "w": 22.994222027081797, "h": 2.687815904713433}, {"s": 15, "u": "https://mgopsbs.pl/warsztat-terapii-zajeciowej", "x": 5.375621556242441, "y": 11.543301609379201, "w": 35.033934123733005, "h": 2.687815904713433}, {"s": 16, "u": "https://psar.pl", "x": 5.375621556242441, "y": 11.543301609379201, "w": 6.479303805742545, "h": 2.687815904713433}, {"s": 17, "u": "https://wzrastanie.com.pl/index.php/warsztaty-terapii-zajeciowej-w-przeworsku/", "x": 5.375621556242441, "y": 14.615811867157053, "w": 16.081507144123616, "h": 2.6878107781212206}, {"s": 18, "u": "https://www.facebook.com/profile.php?id=61593547237875", "x": 5.375621556242441, "y": 14.615811867157053, "w": 34.25782701850915, "h": 2.6878107781212206}, {"s": 19, "u": "https://caritasrudnik.pl/placowki/warsztaty-terapii-zajeciowej", "x": 5.375621556242441, "y": 11.543301609379201, "w": 13.894301687352616, "h": 2.687815904713433}, {"s": 20, "u": "https://caritas.rzeszow.pl/osoby-niepelnosprawne/warsztaty-terapii-zajeciowej-w-ropczycach", "x": 5.375621556242441, "y": 14.615811867157053, "w": 15.579222863823668, "h": 2.6878107781212206}, {"s": 21, "u": "https://www.facebook.com/wtzrozanka", "x": 5.375621556242441, "y": 14.615811867157053, "w": 17.070957384287645, "h": 2.6878107781212206}, {"s": 22, "u": "https://www.facebook.com/FundacjaParasolRzeszow", "x": 5.375621556242441, "y": 14.615811867157053, "w": 28.746135451751698, "h": 2.6878107781212206}, {"s": 23, "u": "https://fundacjazztp.pl", "x": 5.375621556242441, "y": 11.543301609379201, "w": 13.612081504383966, "h": 2.687815904713433}, {"s": 24, "u": "https://www.es.rops.rzeszow.pl", "x": 39.831675952552004, "y": 86.56095103092242, "w": 20.336650453128414, "h": 2.8557989517537967}, {"s": 25, "u": "https://creativecommons.org/licenses/by/4.0/deed.pl", "x": 12.431124848810644, "y": 87.56888007271787, "w": 76.817636960233, "h": 4.367692514446983}];
+const ks = document.getElementById('ksiazka');
+for (let i = 1; i <= N; i++) {
+  const d = document.createElement('div');
+  d.className = 'page';
+  if (i === 1 || i === N) d.dataset.density = 'hard';
+  const im = document.createElement('img');
+  im.src = 'strony/' + String(i).padStart(3, '0') + '.jpg';
+  im.alt = 'Strona ' + i;
+  im.loading = i <= 3 ? 'eager' : 'lazy';
+  d.appendChild(im);
+  LINKI.filter(l => l.s === i).forEach(l => {
+    const a = document.createElement('a');
+    a.className = 'lk'; a.href = l.u; a.target = '_blank'; a.rel = 'noopener';
+    a.title = l.u; a.setAttribute('aria-label', 'Link: ' + l.u);
+    Object.assign(a.style, {left: l.x + '%', top: l.y + '%', width: l.w + '%', height: l.h + '%'});
+    ['mousedown', 'touchstart', 'pointerdown'].forEach(ev => a.addEventListener(ev, e => e.stopPropagation(), {passive: true}));
+    a.addEventListener('click', e => { e.stopPropagation(); });
+    d.appendChild(a);
+  });
+  ks.appendChild(d);
+}
+function rozmiar() {
+  const sc = document.getElementById('scena');
+  const H = sc.clientHeight - 22, Wd = sc.clientWidth - 24;
+  const pion = Wd < 700 || Wd / H < 1.25;
+  const s = pion ? Math.min(H, Wd) : Math.min(H, Wd / 2);
+  return Math.max(200, Math.floor(s));
+}
+const s = rozmiar();
+const pf = new St.PageFlip(ks, {
+  width: s, height: s, size: 'fixed', showCover: true, usePortrait: true,
+  maxShadowOpacity: 0.35, mobileScrollSupport: false, flippingTime: 700,
+  showPageCorners: false, disableFlipByClick: true, useMouseEvents: false
+});
+pf.loadFromHTML(document.querySelectorAll('.page'));
+// klik: lewa połowa książki = wstecz, prawa = dalej (okładka: zawsze dalej)
+let ruch = null;
+ks.addEventListener('pointerdown', e => { ruch = {x: e.clientX, y: e.clientY}; });
+ks.addEventListener('pointerup', e => {
+  if (!ruch) return;
+  const sx = e.clientX - ruch.x;
+  if (Math.abs(sx) > 40 && Math.abs(sx) > Math.abs(e.clientY - ruch.y)) { ruch = null; if (sx < 0) pf.flipNext(); else pf.flipPrev(); return; }
+  if (Math.hypot(sx, e.clientY - ruch.y) > 8) { ruch = null; return; }
+  const dx = e.clientX - (ruch ? ruch.x : e.clientX);
+  ruch = null;
+  if (e.target.closest('a.lk')) return;
+  const r = ks.getBoundingClientRect();
+  const b = pf.getBoundsRect();
+  const srodek = r.left + b.left + b.width / 2;
+  const i = pf.getCurrentPageIndex();
+  if (pf.getOrientation() === 'landscape' && i === 0) { pf.flipNext(); return; }
+  if (e.clientX < srodek) pf.flipPrev(); else pf.flipNext();
+});
+const nr = document.getElementById('nr');
+function odswiez() {
+  const i = pf.getCurrentPageIndex() + 1;
+  nr.value = i;
+  document.getElementById('wstecz').disabled = i <= 1;
+  document.getElementById('pierwsza').disabled = i <= 1;
+  document.getElementById('dalej').disabled = i >= N || (pf.getOrientation() === 'landscape' && i >= N - 1);
+  document.getElementById('ostatnia').disabled = document.getElementById('dalej').disabled;
+  history.replaceState(null, '', '#' + i);
+}
+pf.on('flip', odswiez); pf.on('changeOrientation', odswiez);
+document.getElementById('wstecz').onclick = () => pf.flipPrev();
+document.getElementById('dalej').onclick = () => pf.flipNext();
+document.getElementById('pierwsza').onclick = () => { pf.turnToPage(0); odswiez(); };
+document.getElementById('ostatnia').onclick = () => { pf.turnToPage(N - 1); odswiez(); };
+function idz() { let v = parseInt(nr.value, 10); if (isNaN(v)) return; v = Math.min(N, Math.max(1, v)); pf.turnToPage(v - 1); odswiez(); }
+nr.addEventListener('change', idz);
+nr.addEventListener('keydown', e => { if (e.key === 'Enter') { idz(); nr.blur(); } });
+document.addEventListener('keydown', e => {
+  if (e.target === nr) return;
+  if (e.key === 'ArrowRight' || e.key === 'PageDown') pf.flipNext();
+  if (e.key === 'ArrowLeft' || e.key === 'PageUp') pf.flipPrev();
+});
+document.getElementById('pelny').onclick = () => {
+  if (!document.fullscreenElement) document.documentElement.requestFullscreen?.(); else document.exitFullscreen?.();
+};
+let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => location.reload(), 400); });
+const start = parseInt(location.hash.slice(1), 10);
+if (start > 1 && start <= N) pf.turnToPage(start - 1);
+odswiez();
+</script>
+</body>
+</html>
